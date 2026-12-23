@@ -73,15 +73,7 @@ const rilFinn = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=arilcihuyy&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8" alt="trophy"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arilcihuyy&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=38bdf8&point=ffffff&area=true&area_color=6d28d9" width="100%" alt="activity graph"/>
+<img src="https://ghchart.rshah.org/a78bfa/arilcihuyy" width="90%" alt="contributions"/>
 
 </div>
 
