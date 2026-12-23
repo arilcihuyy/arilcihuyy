@@ -1,40 +1,32 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,50:1e1b4b,100:6d28d9&height=210&section=header&text=RilFinn&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=build%20small%20things%20that%20actually%20work&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,50:1e1b4b,100:6d28d9&height=210&section=header&text=RilFinn&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20ask%20nicely.%20Things%20appear.&descAlignY=60&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Android+%2F+Web+%2F+Bots;Warehouse+SN+Scanner+%E2%80%A2+Columbina+Bot;Learning+by+building+real+things;Calm+hands%2C+sharp+code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=I+don%27t+write+code.;Never+learned+it%2C+honestly.;I+just+know+what+I+want.;Somehow+it+works+anyway" alt="Typing SVG"/>
 </a>
 
 </div>
 
 ---
 
-## About
+## Oh, hi
 
-```ts
-const rilFinn = {
-  role: "newbie who ships",
-  focusedOn: ["Android apps", "Web tools", "Automation bots"],
-  currently: "Warehouse SN Scanner — easy inventory, zero friction",
-  stack: ["Java", "TypeScript", "JavaScript", "HTML/CSS", "Node.js"],
-  motto: "make it work, then make it quiet and clean",
-};
+```txt
+name     : RilFinn
+does     : keeps a quiet AI close, then asks for strange things
+doesn't  : write code — not a single line, not even a little
+hobby    : staring at something until it makes sense
+currently: Warehouse SN Scanner, an app I wished existed
 ```
 
----
+I'll be honest: I can't code. Someone else does the typing — I just point at the screen, say "not like that, like this", and keep nudging until it bends.
 
-## Tech & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,ts,js,nodejs,html,css,android,git,github,linux,vscode&theme=dark" alt="skills"/>
-
-</div>
+These exist because I was too stubborn to accept "it can't be done".
 
 ---
 
-## What I've Built
+## Things That Exist Because I Asked
 
 <div align="center">
 
@@ -50,32 +42,11 @@ const rilFinn = {
 
 </div>
 
-- **Warehouse SN Scanner** — Android app + PWA for scanning warehouse serial numbers
-- **Columbina Bot** — WhatsApp bot built on Baileys: stickers, automation, quiet utility
-- **arilcihuyy.github.io** — landing page & Android asset links
+- **Warehouse SN Scanner** — a scanner app for my own work. I wanted it, so I asked.
+- **Columbina Bot** — a quiet WhatsApp bot that makes stickers and keeps the chat company
+- **arilcihuyy.github.io** — a small landing page for the above
 
 ---
-
-## Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arilcihuyy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=38bdf8&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arilcihuyy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=6" alt="top langs"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=arilcihuyy&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=38bdf8&currStreakLabel=a78bfa" alt="streak"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/a78bfa/arilcihuyy" width="90%" alt="contributions"/>
-
-</div>
 
 <div align="center">
 
